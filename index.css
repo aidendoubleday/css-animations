@@ -6,3 +6,71 @@
     flex-wrap: wrap;
     gap: 10px;
 }
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+img {
+    animation: spin 2.6s linear;
+}
+
+@keyframes move {
+    0% {
+        transform: translateX(0px);
+    }
+    33% {
+        transform: translateX(50px);
+    }
+    66% {
+        transform: translateX(-50px)
+    }
+    100% {
+        transform: translateX(0px)
+    }
+}
+
+#bear:active {
+    animation: move 2s;
+}
+
+#elephant:active {
+    animation: disappear 2s;
+}
+
+@keyframes disappear {
+    0% {
+        opacity: 100%;
+        scale: 100%;
+    }
+    100% {
+        opacity: 0%;
+        scale: 10%;
+    }
+}
+
+@keyframes dance {
+    0% {
+        transform: rotate(0deg);
+    }
+    50% {
+        transform: rotate(360deg);
+        transform: translateX(50px);
+        transform: translateY(50px);
+    }
+    100% {
+        transform: rotate(-360deg);
+        transform: translateX(-50px);
+        transform: translateY(-50px);
+    }
+}
+
+#giraffe:active {
+    animation: dance 1s linear;
+    animation-iteration-count: infinite;
+}
